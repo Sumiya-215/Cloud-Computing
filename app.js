@@ -82,7 +82,7 @@ function sidebar(activePage, moduleNumber) {
   const subjectExpanded = activePage === 'subject';
   const modulesExpanded = activePage === 'cloud';
   return `<aside class="sidebar" id="sidebar">
-    <a class="brand" href="index.html" aria-label="CLOUD COMPUTING home"><span class="brand-mark">${icon('cloud')}</span><span class="brand-name">CLOUD<br>COMPUTING</span></a>
+    <a class="brand" href="index.html" aria-label="CLOUD COMPUTING home"><span class="brand-mark"><img src="assets/mbu-logo.png" alt="Mohan Babu University"></span><span class="brand-name">CLOUD<br>COMPUTING</span></a>
     <div class="sidebar-caption">WORKSPACE</div>
     <nav class="primary-nav" aria-label="Main navigation">
       ${navLink('home', activePage)}
